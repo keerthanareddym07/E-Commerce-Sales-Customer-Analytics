@@ -74,3 +74,7 @@
 
 \- Revenue by customer state (vw\_sales): SP 38.27% (5,163,867.22 BRL), RJ 13.43%, MG 11.66%, RS 5.50%, PR 5.02%. Top 3 states = 63.36% of revenue, top 5 = 73.88%. Revenue is concentrated in a few states; the reason is not in the data.
 
+
+
+\- Average order value by state (states with at least 100 orders): highest PB 216.34 (531 orders), AL 195.41, RO 187.12; lowest PR 135.87, ES 135.55, SP 125.57 (41,125 orders). SP is below the overall average of 137.42. Small states have higher averages but also far fewer orders, so their averages are less stable. The reason is not in the data.
+
