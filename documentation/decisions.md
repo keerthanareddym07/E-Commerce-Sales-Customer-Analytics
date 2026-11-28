@@ -86,3 +86,7 @@
 
 \- Payment methods (order\_payments, includes freight and canceled orders): credit card 78.34% of payment value (76,505 orders), boleto 17.92% (19,784), voucher 2.37%, debit card 1.36%, not\_defined 3 orders with value 0. Order counts per method sum to 101,686 because some orders are paid with more than one method. Payment total 16,008,872.12 matches Check 10.
 
+
+
+\- One-time vs repeat customers (vw\_customer\_summary, 94,983 people): one-time 92,096 (96.96%) = 12,743,932.31 BRL (94.44% of revenue); repeat 2,887 (3.04%) = 750,468.43 BRL (5.56%). Average spend per repeat customer is about 260 BRL vs about 138 BRL for one-time customers. Repeat purchasing is very low; the observation window ends in 2018, so the true repeat rate may be higher.
+
