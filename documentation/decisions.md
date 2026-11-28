@@ -66,3 +66,7 @@
 
 \- Top revenue months (vw\_sales): 2017-11 = 1,003,862.14; 2018-04 = 993,592.98; 2018-05 = 992,871.75. The three are within about 1% of each other, so revenue plateaued around 1M BRL per month in 2018. The cause of the Nov 2017 peak is not in the data.
 
+
+
+\- Month-over-month growth (Q13): meaningful only for 2017-02 to 2018-08. 2016-10, 2016-12, 2017-01 and 2018-09 are excluded because one of the two months has 1-2 orders. Note: LAG compares with the previous row, and Nov 2016 has no row, so Dec 2016 is compared with Oct 2016. 2017 shows strong growth with a peak in Nov 2017 (+52% vs Oct, then -26% in Dec); 2018 is roughly flat at 850k-990k BRL per month.
+
