@@ -78,3 +78,7 @@
 
 \- Average order value by state (states with at least 100 orders): highest PB 216.34 (531 orders), AL 195.41, RO 187.12; lowest PR 135.87, ES 135.55, SP 125.57 (41,125 orders). SP is below the overall average of 137.42. Small states have higher averages but also far fewer orders, so their averages are less stable. The reason is not in the data.
 
+
+
+\- Freight as % of revenue by state (states with at least 100 orders): highest MA 26.32%, RO 24.75%, AM 24.51%; lowest DF 16.76%, MS 16.38%, SP 13.83%. Small, remote states pay proportionally more for delivery; SP pays the least. Distance and carrier costs are not in the data, so the cause is not confirmed.
+
