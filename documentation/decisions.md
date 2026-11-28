@@ -82,3 +82,7 @@
 
 \- Freight as % of revenue by state (states with at least 100 orders): highest MA 26.32%, RO 24.75%, AM 24.51%; lowest DF 16.76%, MS 16.38%, SP 13.83%. Small, remote states pay proportionally more for delivery; SP pays the least. Distance and carrier costs are not in the data, so the cause is not confirmed.
 
+
+
+\- Payment methods (order\_payments, includes freight and canceled orders): credit card 78.34% of payment value (76,505 orders), boleto 17.92% (19,784), voucher 2.37%, debit card 1.36%, not\_defined 3 orders with value 0. Order counts per method sum to 101,686 because some orders are paid with more than one method. Payment total 16,008,872.12 matches Check 10.
+
