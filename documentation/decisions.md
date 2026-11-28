@@ -90,3 +90,7 @@
 
 \- One-time vs repeat customers (vw\_customer\_summary, 94,983 people): one-time 92,096 (96.96%) = 12,743,932.31 BRL (94.44% of revenue); repeat 2,887 (3.04%) = 750,468.43 BRL (5.56%). Average spend per repeat customer is about 260 BRL vs about 138 BRL for one-time customers. Repeat purchasing is very low; the observation window ends in 2018, so the true repeat rate may be higher.
 
+
+
+\- Orders per customer (vw\_customer\_summary): 1 order = 92,096 people; 2 = 2,651; 3 = 188; 4 = 29; 5 = 9; 6 = 5; 7 = 3; 9 = 1; 16 = 1. Customers sum to 94,983 and orders sum to 98,199, matching earlier totals. About 92% of repeat customers ordered exactly twice. The maximum is 16 orders for one person (possibly a reseller; not confirmed).
+
