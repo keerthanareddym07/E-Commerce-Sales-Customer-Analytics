@@ -70,3 +70,7 @@
 
 \- Month-over-month growth (Q13): meaningful only for 2017-02 to 2018-08. 2016-10, 2016-12, 2017-01 and 2018-09 are excluded because one of the two months has 1-2 orders. Note: LAG compares with the previous row, and Nov 2016 has no row, so Dec 2016 is compared with Oct 2016. 2017 shows strong growth with a peak in Nov 2017 (+52% vs Oct, then -26% in Dec); 2018 is roughly flat at 850k-990k BRL per month.
 
+
+
+\- Revenue by customer state (vw\_sales): SP 38.27% (5,163,867.22 BRL), RJ 13.43%, MG 11.66%, RS 5.50%, PR 5.02%. Top 3 states = 63.36% of revenue, top 5 = 73.88%. Revenue is concentrated in a few states; the reason is not in the data.
+
