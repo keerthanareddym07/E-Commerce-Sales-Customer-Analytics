@@ -102,3 +102,7 @@
 
 \- Customer spend (vw\_customer\_summary): average 142.07 BRL, median 89.89 BRL. The average is about 58% above the median because a few large spenders pull it up, so the median is used to describe a typical customer. 9 of the top 10 customers placed one order; the top customer spent 13,440 BRL in one order (more than the highest single item price of 6,735, so it contains several items).
 
+
+
+\- Customer segments (Q24, three equal groups by total spend, 31,661 customers each): High 128.90-13,440.00 BRL = 70.83% of revenue (avg about 302 BRL); Medium 58.90-128.89 = 20.97% (avg about 89); Low 0.85-58.90 = 8.19% (avg about 35). Cut-offs are rank-based, not business-defined. Overall: 1.034 orders and 142.07 BRL per customer. Segments mostly reflect order size because 97% of customers ordered once.
+
