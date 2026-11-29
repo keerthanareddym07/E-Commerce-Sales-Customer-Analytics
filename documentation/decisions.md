@@ -94,3 +94,11 @@
 
 \- Orders per customer (vw\_customer\_summary): 1 order = 92,096 people; 2 = 2,651; 3 = 188; 4 = 29; 5 = 9; 6 = 5; 7 = 3; 9 = 1; 16 = 1. Customers sum to 94,983 and orders sum to 98,199, matching earlier totals. About 92% of repeat customers ordered exactly twice. The maximum is 16 orders for one person (possibly a reseller; not confirmed).
 
+
+
+\- Customer concentration (Q25, quintiles by total spend, 94,983 customers): top 20% = 56.67% of revenue (about 403 BRL per customer), next 20% = 19.72%, middle 20% = 12.47%, next 20% = 7.54%, bottom 20% = 3.61% (about 26 BRL per customer). The 80/20 rule does not hold: top 40% = 76.39%. Because 97% of customers ordered once, spend differences reflect order size, not loyalty.
+
+
+
+\- Customer spend (vw\_customer\_summary): average 142.07 BRL, median 89.89 BRL. The average is about 58% above the median because a few large spenders pull it up, so the median is used to describe a typical customer. 9 of the top 10 customers placed one order; the top customer spent 13,440 BRL in one order (more than the highest single item price of 6,735, so it contains several items).
+
