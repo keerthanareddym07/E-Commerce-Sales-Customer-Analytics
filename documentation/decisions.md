@@ -106,3 +106,7 @@
 
 \- Customer segments (Q24, three equal groups by total spend, 31,661 customers each): High 128.90-13,440.00 BRL = 70.83% of revenue (avg about 302 BRL); Medium 58.90-128.89 = 20.97% (avg about 89); Low 0.85-58.90 = 8.19% (avg about 35). Cut-offs are rank-based, not business-defined. Overall: 1.034 orders and 142.07 BRL per customer. Segments mostly reflect order size because 97% of customers ordered once.
 
+
+
+\- Categories (vw\_sales): top 3 by revenue are health\_beauty 9.31% (1,255,695.13 BRL), watches\_gifts 8.88%, bed\_bath\_table 7.68% = 25.87% together; top 10 = 62.38%. Revenue is spread across many categories. bed\_bath\_table leads in units (11,097) but has a lower average price (about 93 BRL) than watches\_gifts (about 201 BRL). Weakest categories with at least 50 units: dvds\_blu\_ray 4,559.49, books\_imported 4,639.85, cine\_photo 6,933.46. Low revenue does not prove a bad category; there is no cost data to judge margin.
+
