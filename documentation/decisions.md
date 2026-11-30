@@ -110,3 +110,7 @@
 
 \- Categories (vw\_sales): top 3 by revenue are health\_beauty 9.31% (1,255,695.13 BRL), watches\_gifts 8.88%, bed\_bath\_table 7.68% = 25.87% together; top 10 = 62.38%. Revenue is spread across many categories. bed\_bath\_table leads in units (11,097) but has a lower average price (about 93 BRL) than watches\_gifts (about 201 BRL). Weakest categories with at least 50 units: dvds\_blu\_ray 4,559.49, books\_imported 4,639.85, cine\_photo 6,933.46. Low revenue does not prove a bad category; there is no cost data to judge margin.
 
+
+
+\- Review score by category (Q36, reviews averaged per order first, categories with at least 100 reviewed orders): lowest are office\_furniture 3.62 (1,262 orders), fashion\_male\_clothing 3.73 (110), audio 3.84 (346). Scores reflect the whole order (delivery, seller), not only the product. Overall average score still to be compared.
+
