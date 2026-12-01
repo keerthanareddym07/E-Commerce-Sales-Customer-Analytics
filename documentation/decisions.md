@@ -132,3 +132,7 @@
 
 \- Sellers: top 3 sellers = 1.70%, 1.65%, 1.48% of revenue (4.83% together). Revenue is spread across many sellers (no seller dependence). Revenue per order varies a lot between top sellers (about 111 to 622 BRL).
 
+
+
+**- Python (Google Colab, because Smart App Control blocks pandas on the laptop): loaded all 9 CSV files with pandas. Rows and columns match the MySQL tables exactly, including order\_reviews = 99,224 rows (confirms the file count after the manual insert).**
+
