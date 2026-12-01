@@ -142,3 +142,7 @@
 
 **- Python uniqueness check matches SQL Check 1 exactly: orders 99,441/99,441; customer\_id 99,441/99,441; customer\_unique\_id 99,441/96,096 (3,345 repeated); order\_reviews order\_id 99,224/98,673 (551); order\_payments order\_id 103,886/99,440 (4,446). Date columns load as text (object) in pandas and are converted to datetime before time analysis.**
 
+
+
+**- Missing values in Python (matches SQL): orders missing 2,965 delivered dates, 1,783 carrier dates, 160 approved dates (expected for undelivered orders, left empty). products: 610 missing category and descriptive fields (category becomes 'unknown'), 2 missing weight/size (not used). order\_reviews: 88.34% have no comment title and 58.70% no comment text (optional fields, not an error); review\_score has no missing values.**
+
