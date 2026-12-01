@@ -126,3 +126,9 @@
 
 \- Cross-check, freight vs delivery time: the three highest-freight states rank among the slowest for delivery: AM 1st slowest, MA 4th, RO 10th. Higher freight and slower delivery tend to go together in remote states; distance is not measured, so the cause is not confirmed.
 
+
+
+\- Top 3 categories by year (vw\_sales): 2017 = bed\_bath\_table 497,971; watches\_gifts 486,519; health\_beauty 481,143. 2018 (Jan-Aug only) = health\_beauty 770,003; watches\_gifts 708,306; bed\_bath\_table 537,514. Same three categories lead both years; health\_beauty rose from 3rd to 1st. 2018 covers 8 months, so totals are not directly comparable.
+
+\- Sellers: top 3 sellers = 1.70%, 1.65%, 1.48% of revenue (4.83% together). Revenue is spread across many sellers (no seller dependence). Revenue per order varies a lot between top sellers (about 111 to 622 BRL).
+
