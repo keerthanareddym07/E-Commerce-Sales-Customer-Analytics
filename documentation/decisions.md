@@ -118,3 +118,7 @@
 
 \- Delivery (delivered orders with a delivery date, 96,470): average 12.5 days from purchase to delivery; 7,826 orders (8.11%) arrived after the estimated date. Average review score is 4.29 for on-time orders (88,163) and 2.57 for late orders (7,661). Overall score distribution (99,224 reviews): 1 star 11.51%, 2 stars 3.18%, 3 stars 8.24%, 4 stars 19.29%, 5 stars 57.78%; average about 4.09. Late delivery is strongly associated with low scores, but the data cannot prove it causes them.
 
+
+
+\- Delivery time by state (delivered orders with a delivery date, states with at least 100 orders): slowest AM 26.4 days (145 orders), AL 24.5, PA 23.7; fastest MG 11.9, PR 11.9, SP 8.7 (40,494 orders). Overall average is 12.5 days. AM is also among the highest-freight states. Distance and seller location are not analysed, so the cause is not confirmed.
+
