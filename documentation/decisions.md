@@ -122,3 +122,7 @@
 
 \- Delivery time by state (delivered orders with a delivery date, states with at least 100 orders): slowest AM 26.4 days (145 orders), AL 24.5, PA 23.7; fastest MG 11.9, PR 11.9, SP 8.7 (40,494 orders). Overall average is 12.5 days. AM is also among the highest-freight states. Distance and seller location are not analysed, so the cause is not confirmed.
 
+
+
+\- Cross-check, freight vs delivery time: the three highest-freight states rank among the slowest for delivery: AM 1st slowest, MA 4th, RO 10th. Higher freight and slower delivery tend to go together in remote states; distance is not measured, so the cause is not confirmed.
+
