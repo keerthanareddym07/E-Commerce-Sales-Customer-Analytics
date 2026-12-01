@@ -130,9 +130,15 @@
 
 \- Top 3 categories by year (vw\_sales): 2017 = bed\_bath\_table 497,971; watches\_gifts 486,519; health\_beauty 481,143. 2018 (Jan-Aug only) = health\_beauty 770,003; watches\_gifts 708,306; bed\_bath\_table 537,514. Same three categories lead both years; health\_beauty rose from 3rd to 1st. 2018 covers 8 months, so totals are not directly comparable.
 
+
+
 \- Sellers: top 3 sellers = 1.70%, 1.65%, 1.48% of revenue (4.83% together). Revenue is spread across many sellers (no seller dependence). Revenue per order varies a lot between top sellers (about 111 to 622 BRL).
 
 
 
 **- Python (Google Colab, because Smart App Control blocks pandas on the laptop): loaded all 9 CSV files with pandas. Rows and columns match the MySQL tables exactly, including order\_reviews = 99,224 rows (confirms the file count after the manual insert).**
+
+
+
+**- Python uniqueness check matches SQL Check 1 exactly: orders 99,441/99,441; customer\_id 99,441/99,441; customer\_unique\_id 99,441/96,096 (3,345 repeated); order\_reviews order\_id 99,224/98,673 (551); order\_payments order\_id 103,886/99,440 (4,446). Date columns load as text (object) in pandas and are converted to datetime before time analysis.**
 
