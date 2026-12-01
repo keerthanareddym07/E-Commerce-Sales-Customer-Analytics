@@ -114,3 +114,7 @@
 
 \- Review score by category (Q36, reviews averaged per order first, categories with at least 100 reviewed orders): lowest are office\_furniture 3.62 (1,262 orders), fashion\_male\_clothing 3.73 (110), audio 3.84 (346). Scores reflect the whole order (delivery, seller), not only the product. Overall average score still to be compared.
 
+
+
+\- Delivery (delivered orders with a delivery date, 96,470): average 12.5 days from purchase to delivery; 7,826 orders (8.11%) arrived after the estimated date. Average review score is 4.29 for on-time orders (88,163) and 2.57 for late orders (7,661). Overall score distribution (99,224 reviews): 1 star 11.51%, 2 stars 3.18%, 3 stars 8.24%, 4 stars 19.29%, 5 stars 57.78%; average about 4.09. Late delivery is strongly associated with low scores, but the data cannot prove it causes them.
+
