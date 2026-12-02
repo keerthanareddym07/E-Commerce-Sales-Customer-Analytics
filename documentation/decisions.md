@@ -166,3 +166,7 @@
 
 **- Charts show only complete months (2017-01 to 2018-08) so incomplete months do not look like declines. Line chart y-axis does not start at zero; bar charts must.**
 
+
+
+**- Python category revenue matches SQL Q30/Q31 exactly: top 3 = health\_beauty 1,255,695.13 (9.31%), watches\_gifts 1,198,185.21 (8.88%), bed\_bath\_table 1,035,964.06 (7.68%); weakest with at least 50 units = dvds\_blu\_ray 4,559.49 (62 units). Bar charts start at zero.**
+
