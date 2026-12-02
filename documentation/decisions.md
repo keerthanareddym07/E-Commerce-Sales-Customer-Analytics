@@ -162,3 +162,7 @@
 
 **- Python monthly revenue and growth match SQL Q13 exactly (Nov 2017 = +52.06%, Dec 2016 = -99.98%). Monthly revenue chart: climbs through 2017, peaks Nov 2017 (about 1.0M BRL), plateaus at about 850k-990k in 2018. The drops at both ends (2016-09/12 and 2018-09) are incomplete months, not real declines; charts and growth statements use only 2017-01 to 2018-08.**
 
+
+
+**- Charts show only complete months (2017-01 to 2018-08) so incomplete months do not look like declines. Line chart y-axis does not start at zero; bar charts must.**
+
