@@ -170,3 +170,7 @@
 
 **- Python category revenue matches SQL Q30/Q31 exactly: top 3 = health\_beauty 1,255,695.13 (9.31%), watches\_gifts 1,198,185.21 (8.88%), bed\_bath\_table 1,035,964.06 (7.68%); weakest with at least 50 units = dvds\_blu\_ray 4,559.49 (62 units). Bar charts start at zero.**
 
+
+
+**- Python customer analysis matches SQL exactly: one-time 92,096 (96.96% of customers, 94.44% of revenue), repeat 2,887 (3.04%, 5.56%); orders per customer identical to Q23 (max 16); revenue by customer quintile 56.67 / 19.72 / 12.47 / 7.54 / 3.61 % (80/20 rule does not hold).**
+
