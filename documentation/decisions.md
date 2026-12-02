@@ -158,3 +158,7 @@
 
 **- Python headline KPIs match SQL exactly: revenue 13,494,400.74 BRL, 98,199 valid orders, 94,983 customers, average order value 137.42, 112,101 units, and 32,729 products sold (SQL Q3 confirmed).**
 
+
+
+**- Python monthly revenue and growth match SQL Q13 exactly (Nov 2017 = +52.06%, Dec 2016 = -99.98%). Monthly revenue chart: climbs through 2017, peaks Nov 2017 (about 1.0M BRL), plateaus at about 850k-990k in 2018. The drops at both ends (2016-09/12 and 2018-09) are incomplete months, not real declines; charts and growth statements use only 2017-01 to 2018-08.**
+
