@@ -178,3 +178,7 @@
 
 **- Python regional and delivery checks: revenue and orders by state match SQL Q16 exactly (SP 5,163,867.22 / 41,125 orders / 38.27%). Late share 8.11% and review scores (on time 4.29 for 88,163 orders; late 2.57 for 7,661) match SQL Q38/Q39. Average delivery time differs by definition: 12.5 days in SQL (DATEDIFF counts calendar dates) vs 12.1 in Python (.dt.days drops partial days). Reports state which definition is used.**
 
+
+
+**- Outliers (Python boxplots): item price quartiles 39.90 / 74.99 / 134.90, mean 120.65, max 6,735.00; the upper whisker is at about 277. Many items lie above it, and the top-priced items were reviewed in SQL and are plausible for their categories, so no price outliers are removed. Delivery times reach about 210 days; they cannot be verified, are kept, and delivery time is reported with the median because outliers pull the average up.**
+
