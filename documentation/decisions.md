@@ -146,3 +146,7 @@
 
 **- Missing values in Python (matches SQL): orders missing 2,965 delivered dates, 1,783 carrier dates, 160 approved dates (expected for undelivered orders, left empty). products: 610 missing category and descriptive fields (category becomes 'unknown'), 2 missing weight/size (not used). order\_reviews: 88.34% have no comment title and 58.70% no comment text (optional fields, not an error); review\_score has no missing values.**
 
+
+
+**- Duplicates in Python (exact duplicate rows across all columns): only geolocation has any (261,831 of 1,000,163 rows). No duplicates in customers, order\_items, order\_payments, order\_reviews, orders, products, sellers or the translation table, so no sale or payment is double-counted. The SQL geolocation check gave 280,009 because it compared only ZIP prefix + latitude + longitude; the Python check compares all 5 columns. Geolocation is not used in the analysis.**
+
