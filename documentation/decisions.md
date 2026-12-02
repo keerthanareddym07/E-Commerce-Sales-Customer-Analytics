@@ -154,3 +154,7 @@
 
 **- Python clean sales table: date columns converted to datetime; valid orders exclude canceled and unavailable (same rule as SQL). Joined items + orders + customers + products + category translation gives 112,101 rows, identical to vw\_sales in MySQL (549 of 112,650 items excluded). Join row-count check passed. Order status counts match SQL Q7.**
 
+
+
+**- Python headline KPIs match SQL exactly: revenue 13,494,400.74 BRL, 98,199 valid orders, 94,983 customers, average order value 137.42, 112,101 units, and 32,729 products sold (SQL Q3 confirmed).**
+
