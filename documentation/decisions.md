@@ -148,5 +148,9 @@
 
 
 
-**- Duplicates in Python (exact duplicate rows across all columns): only geolocation has any (261,831 of 1,000,163 rows). No duplicates in customers, order\_items, order\_payments, order\_reviews, orders, products, sellers or the translation table, so no sale or payment is double-counted. The SQL geolocation check gave 280,009 because it compared only ZIP prefix + latitude + longitude; the Python check compares all 5 columns. Geolocation is not used in the analysis.**
+**- Duplicates in Python (exact duplicate rows across all columns): only geolocation has any (261,831 of 1,000,163 rows). No duplicates in customers, order\_items, order\_payments, order\_reviews, orders, products, sellers or the translation table, so no sale or payment is double-counted. The SQL geolocation check gave 280,009 because it compared only ZIP prefix + latitude + longitude; the Python check compares all 5 columns. Geolocation is not used in the analysis.** 
+
+
+
+**- Python clean sales table: date columns converted to datetime; valid orders exclude canceled and unavailable (same rule as SQL). Joined items + orders + customers + products + category translation gives 112,101 rows, identical to vw\_sales in MySQL (549 of 112,650 items excluded). Join row-count check passed. Order status counts match SQL Q7.**
 
