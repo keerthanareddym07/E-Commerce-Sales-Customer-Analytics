@@ -174,3 +174,7 @@
 
 **- Python customer analysis matches SQL exactly: one-time 92,096 (96.96% of customers, 94.44% of revenue), repeat 2,887 (3.04%, 5.56%); orders per customer identical to Q23 (max 16); revenue by customer quintile 56.67 / 19.72 / 12.47 / 7.54 / 3.61 % (80/20 rule does not hold).**
 
+
+
+**- Python regional and delivery checks: revenue and orders by state match SQL Q16 exactly (SP 5,163,867.22 / 41,125 orders / 38.27%). Late share 8.11% and review scores (on time 4.29 for 88,163 orders; late 2.57 for 7,661) match SQL Q38/Q39. Average delivery time differs by definition: 12.5 days in SQL (DATEDIFF counts calendar dates) vs 12.1 in Python (.dt.days drops partial days). Reports state which definition is used.**
+
