@@ -148,7 +148,7 @@
 
 
 
-**- Duplicates in Python (exact duplicate rows across all columns): only geolocation has any (261,831 of 1,000,163 rows). No duplicates in customers, order\_items, order\_payments, order\_reviews, orders, products, sellers or the translation table, so no sale or payment is double-counted. The SQL geolocation check gave 280,009 because it compared only ZIP prefix + latitude + longitude; the Python check compares all 5 columns. Geolocation is not used in the analysis.** 
+**- Duplicates in Python (exact duplicate rows across all columns): only geolocation has any (261,831 of 1,000,163 rows). No duplicates in customers, order\_items, order\_payments, order\_reviews, orders, products, sellers or the translation table, so no sale or payment is double-counted. The SQL geolocation check gave 280,009 because it compared only ZIP prefix + latitude + longitude; the Python check compares all 5 columns. Geolocation is not used in the analysis.**
 
 
 
@@ -181,4 +181,8 @@
 
 
 **- Outliers (Python boxplots): item price quartiles 39.90 / 74.99 / 134.90, mean 120.65, max 6,735.00; the upper whisker is at about 277. Many items lie above it, and the top-priced items were reviewed in SQL and are plausible for their categories, so no price outliers are removed. Delivery times reach about 210 days; they cannot be verified, are kept, and delivery time is reported with the median because outliers pull the average up.**
+
+
+
+**- Power BI loaded from MySQL (localhost, olist\_ecommerce, Import mode): vw\_sales and vw\_customer\_summary only. Row counts checked in Power BI: vw\_sales 112,101 and vw\_customer\_summary 94,983, matching SQL and Python.**
 
