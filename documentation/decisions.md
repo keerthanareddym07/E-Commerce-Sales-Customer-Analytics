@@ -186,3 +186,7 @@
 
 **- Power BI loaded from MySQL (localhost, olist\_ecommerce, Import mode): vw\_sales and vw\_customer\_summary only. Row counts checked in Power BI: vw\_sales 112,101 and vw\_customer\_summary 94,983, matching SQL and Python.**
 
+
+
+**- Power BI model: renamed tables to fact\_sales (from vw\_sales) and dim\_customer (from vw\_customer\_summary). Created dim\_date with DAX CALENDAR (2016-01-01 to 2018-12-31, 1,096 days) with Year, Month Number, Month Name and Year-Month columns, marked as date table, Month Name sorted by Month Number.**
+
