@@ -198,3 +198,7 @@
 
 **- Power BI KPI measures verified against SQL: Average Order Value = DIVIDE(Total Revenue, Total Orders) = 137.42; Units Sold = COUNTROWS(fact\_sales) = 112,101; Items per Order = 1.14. KPIs are cross-checked in SQL, Python and Power BI.**
 
+
+
+**- Power BI growth measures: Revenue Previous Month = CALCULATE(Total Revenue, DATEADD(dim\_date\[Date], -1, MONTH)); MoM Growth % = DIVIDE(Total Revenue - Revenue Previous Month, Revenue Previous Month). 2017-11 matches SQL Q13 exactly (1,003,862.14 vs 660,179.62 = +52.06%). 2016-12 is blank in Power BI because DATEADD compares with the previous calendar month (Nov 2016, no sales); SQL LAG compared with the previous row (Oct 2016). Growth is only reported for 2017-01 to 2018-08.**
+
