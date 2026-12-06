@@ -194,3 +194,7 @@
 
 **- Power BI measures created: Total Revenue = SUM(price), Total Orders = DISTINCTCOUNT(order\_id), Total Customers = DISTINCTCOUNT(customer\_unique\_id). Verified in a table with full precision: 13,494,400.74 BRL, 98,199 orders, 94,983 customers, matching SQL and Python.**
 
+
+
+**- Power BI KPI measures verified against SQL: Average Order Value = DIVIDE(Total Revenue, Total Orders) = 137.42; Units Sold = COUNTROWS(fact\_sales) = 112,101; Items per Order = 1.14. KPIs are cross-checked in SQL, Python and Power BI.**
+
