@@ -190,3 +190,7 @@
 
 **- Power BI model: renamed tables to fact\_sales (from vw\_sales) and dim\_customer (from vw\_customer\_summary). Created dim\_date with DAX CALENDAR (2016-01-01 to 2018-12-31, 1,096 days) with Year, Month Number, Month Name and Year-Month columns, marked as date table, Month Name sorted by Month Number.**
 
+
+
+**- Power BI measures created: Total Revenue = SUM(price), Total Orders = DISTINCTCOUNT(order\_id), Total Customers = DISTINCTCOUNT(customer\_unique\_id). Verified in a table with full precision: 13,494,400.74 BRL, 98,199 orders, 94,983 customers, matching SQL and Python.**
+
