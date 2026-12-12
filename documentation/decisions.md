@@ -222,3 +222,7 @@
 
 **- Dashboard slicer test: with Year filtered to 2016-2017, Power BI shows revenue 6.15M, 45K orders and average order value 137.75, which equal the SQL sums (44,726.06 + 6,108,492.27 = 6,153,218.33; 293 + 44,375 = 44,668 orders). Top category for 2017 (bed\_bath\_table) matches SQL Q42. The slicer must be reset to the full range before saving.**
 
+
+
+**- Dashboard page 1 (Executive Overview) complete: title, 4 KPI cards (revenue, customers, orders, average order value; verified against SQL), monthly revenue line chart (Jan 2017 to Aug 2018, sorted by month), top 10 categories and top 10 states bar charts (axes start at zero), Year slicer and a footnote explaining the definitions.**
+
