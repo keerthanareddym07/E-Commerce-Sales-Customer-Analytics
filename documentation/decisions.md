@@ -218,3 +218,7 @@
 
 **- Power BI Year slicer (dim\_date\[Year]) tested against SQL Q9: 2017 = 6,108,492.27 and 44,375 orders; 2018 = 7,341,182.41 and 53,531 orders. Both match exactly.**
 
+
+
+**- Dashboard slicer test: with Year filtered to 2016-2017, Power BI shows revenue 6.15M, 45K orders and average order value 137.75, which equal the SQL sums (44,726.06 + 6,108,492.27 = 6,153,218.33; 293 + 44,375 = 44,668 orders). Top category for 2017 (bed\_bath\_table) matches SQL Q42. The slicer must be reset to the full range before saving.**
+
