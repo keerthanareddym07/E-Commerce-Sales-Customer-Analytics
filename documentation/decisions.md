@@ -206,3 +206,7 @@
 
 **- Power BI line chart: Year-Month axis must be sorted by Year-Month ascending (it defaults to sorting by revenue, which reorders months and falsely shows a decline). Chart filtered to 2017-01 to 2018-08 (complete months only).**
 
+
+
+**- Power BI top 10 categories by revenue (Top N filter on category, sorted descending): health\_beauty 1,255,695.13, watches\_gifts 1,198,185.21, bed\_bath\_table 1,035,964.06. Matches SQL Q30 and Python.**
+
