@@ -210,3 +210,7 @@
 
 **- Power BI top 10 categories by revenue (Top N filter on category, sorted descending): health\_beauty 1,255,695.13, watches\_gifts 1,198,185.21, bed\_bath\_table 1,035,964.06. Matches SQL Q30 and Python.**
 
+
+
+**- Power BI top states by revenue: SP 5,163,867.22, RJ 1,811,623.42, MG 1,573,508.20, matching SQL Q16 and Python.**
+
