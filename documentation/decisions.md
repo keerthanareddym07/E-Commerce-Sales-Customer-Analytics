@@ -214,3 +214,7 @@
 
 **- Power BI top states by revenue: SP 5,163,867.22, RJ 1,811,623.42, MG 1,573,508.20, matching SQL Q16 and Python.**
 
+
+
+**- Power BI Year slicer (dim\_date\[Year]) tested against SQL Q9: 2017 = 6,108,492.27 and 44,375 orders; 2018 = 7,341,182.41 and 53,531 orders. Both match exactly.**
+
