@@ -226,3 +226,7 @@
 
 **- Dashboard page 1 (Executive Overview) complete: title, 4 KPI cards (revenue, customers, orders, average order value; verified against SQL), monthly revenue line chart (Jan 2017 to Aug 2018, sorted by month), top 10 categories and top 10 states bar charts (axes start at zero), Year slicer and a footnote explaining the definitions.**
 
+
+
+**- Power BI file ecommerce\_dashboard.pbix (about 15.3 MB) was committed by accident (commit 2b91d49) because git add . picked it up. Stopped tracking it with git rm --cached and added powerbi/\*.pbix to .gitignore. History holds one copy; the dataset license is to be checked before deciding whether to remove it.**
+
