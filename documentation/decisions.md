@@ -242,3 +242,7 @@
 
 **- Sales Performance page: Revenue by year chart (with a note that the years cover different months) and month-over-month growth chart (19 months, 2017-02 to 2018-08) are complete and match SQL Q9 and Q13.**
 
+
+
+**- Revenue by weekday (vw\_sales, valid orders): Monday is highest (15,978 orders, 2,209,954.95 BRL, about 16.4% of revenue); Saturday is lowest (10,763 orders, 1,496,661.79 BRL, about 11.1%). Monday revenue is about 48% above Saturday. Weekdays outperform weekends. Totals sum to 98,199 orders and 13,494,400.74 BRL. The data shows when orders were placed, not why.**
+
