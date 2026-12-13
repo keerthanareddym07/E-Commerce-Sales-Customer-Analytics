@@ -238,3 +238,7 @@
 
 **- Growth chart on the Sales Performance page: the date table also contains months with no sales, which produce meaningless -100% bars (2016-11 and 2018-10, next to months with 44,507 and 145 BRL). Those months and the other thin months (2016-09, 2016-10, 2016-12, 2017-01, 2018-09) are filtered out, leaving 19 months (2017-02 to 2018-08). Largest growth is 2017-02 (about +104%, from a very small base).**
 
+
+
+**- Sales Performance page: Revenue by year chart (with a note that the years cover different months) and month-over-month growth chart (19 months, 2017-02 to 2018-08) are complete and match SQL Q9 and Q13.**
+
