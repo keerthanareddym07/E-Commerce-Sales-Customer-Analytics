@@ -258,3 +258,7 @@
 
 **- Customer Insights page: customers by number of orders (Power BI) matches SQL Q23: 1 order = 92,096, 2 = 2,651, 3 = 188. The chart shows that almost all customers bought once (96.96%), so growth depends on acquiring new customers. Customer measures from dim\_customer do not react to the Year slicer (one-directional relationship).**
 
+
+
+**- Power BI Spend Segment (calculated column on dim\_customer, cut-offs 128.90 and 58.90): High 9,558,724.43 (70.83% of revenue), Medium 2,834,583.98, Low 1,101,092.33; total 13,494,400.74. Matches SQL Q24 for High; Medium/Low differ by exactly 4,476.40 (about 76 customers who spent exactly 58.90 are classed as Medium in Power BI and partly as Low in SQL's NTILE). Note: the first attempt failed because it was created as a measure instead of a column.**
+
