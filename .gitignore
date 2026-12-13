@@ -224,3 +224,5 @@ data/raw/*
 
 dataset/original/*.csv
 dataset/cleaned/*.csv
+
+powerbi/*.pbix
