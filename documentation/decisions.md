@@ -250,3 +250,7 @@
 
 **- Sales Performance page complete: revenue by year (with a note), month-over-month growth, revenue by weekday. Year slicer is synced with the Executive Overview page and must be reset to 2016-2018 before saving.**
 
+
+
+**- Power BI customer measures from dim\_customer: Repeat Customers 2,887, One-time Customers 92,096, Repeat Customer % 3.04% (match SQL Q22). They do not react to the Year slicer, because the relationship dim\_date -> fact\_sales (single direction) does not filter dim\_customer, so they describe each customer's total orders over the whole period.**
+
