@@ -234,3 +234,7 @@
 
 **- Dashboard page 2, Revenue by year chart matches SQL Q9 (2016 = 44,726.06; 2017 = 6,108,492.27; 2018 = 7,341,182.41). Years are not comparable because they cover different months (2016: 3 months of thin data; 2018: Jan to Aug), so the chart carries a note.**
 
+
+
+**- Growth chart on the Sales Performance page: the date table also contains months with no sales, which produce meaningless -100% bars (2016-11 and 2018-10, next to months with 44,507 and 145 BRL). Those months and the other thin months (2016-09, 2016-10, 2016-12, 2017-01, 2018-09) are filtered out, leaving 19 months (2017-02 to 2018-08). Largest growth is 2017-02 (about +104%, from a very small base).**
+
