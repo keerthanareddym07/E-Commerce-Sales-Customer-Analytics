@@ -230,3 +230,7 @@
 
 **- Power BI file ecommerce\_dashboard.pbix (about 15.3 MB) was committed by accident (commit 2b91d49) because git add . picked it up. Stopped tracking it with git rm --cached and added powerbi/\*.pbix to .gitignore. History holds one copy; the dataset license is to be checked before deciding whether to remove it.**
 
+
+
+**- Dashboard page 2, Revenue by year chart matches SQL Q9 (2016 = 44,726.06; 2017 = 6,108,492.27; 2018 = 7,341,182.41). Years are not comparable because they cover different months (2016: 3 months of thin data; 2018: Jan to Aug), so the chart carries a note.**
+
