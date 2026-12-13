@@ -254,3 +254,7 @@
 
 **- Power BI customer measures from dim\_customer: Repeat Customers 2,887, One-time Customers 92,096, Repeat Customer % 3.04% (match SQL Q22). They do not react to the Year slicer, because the relationship dim\_date -> fact\_sales (single direction) does not filter dim\_customer, so they describe each customer's total orders over the whole period.**
 
+
+
+**- Customer Insights page: customers by number of orders (Power BI) matches SQL Q23: 1 order = 92,096, 2 = 2,651, 3 = 188. The chart shows that almost all customers bought once (96.96%), so growth depends on acquiring new customers. Customer measures from dim\_customer do not react to the Year slicer (one-directional relationship).**
+
