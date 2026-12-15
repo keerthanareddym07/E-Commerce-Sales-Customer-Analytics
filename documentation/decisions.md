@@ -274,3 +274,7 @@
 
 **- Product Analysis: lowest-revenue table now uses the measure Revenue (50+ units) = IF(Units Sold >= 50, Total Revenue) with a Bottom 10 filter, so the 50-unit rule is applied before the ranking. It shows the same ten categories as SQL Q31 (revenue total 102,858.90, 1,337 units). The earlier approach (Bottom 10 plus a separate Units Sold filter) returned an empty result.**
 
+
+
+**- Scatter chart (units sold vs average price): bed\_bath\_table has the most units (11,097, average price about 93 BRL); computers has the highest average price (1,098.34 BRL, few units). Categories reach their revenue in different ways (volume vs price), which the revenue ranking does not show. No cost data, so no conclusion about profit.**
+
