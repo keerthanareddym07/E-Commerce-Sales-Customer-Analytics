@@ -266,3 +266,7 @@
 
 **- Product Analysis page: the lowest-revenue view is a table (category, Units Sold, Total Revenue) with a visual-level filter Units Sold >= 50, sorted ascending. Measures can only be used as visual-level filters, not page-level filters, and the Bottom 10 filter combined with the units filter returned an empty chart.**
 
+
+
+**- Product Analysis, lowest-revenue categories with at least 50 units sold (table): dvds\_blu\_ray 4,559.49 (62 units), books\_imported 4,639.85 (60), cine\_photo 6,933.46 (72), tablets\_printing\_image 7,528.41, christmas\_supplies 8,787.83. Matches SQL Q31. Low revenue does not prove a bad category: there is no cost/margin data, and price and volume both affect revenue.**
+
