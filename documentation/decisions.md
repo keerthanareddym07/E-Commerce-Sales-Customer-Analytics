@@ -262,3 +262,7 @@
 
 **- Power BI Spend Segment (calculated column on dim\_customer, cut-offs 128.90 and 58.90): High 9,558,724.43 (70.83% of revenue), Medium 2,834,583.98, Low 1,101,092.33; total 13,494,400.74. Matches SQL Q24 for High; Medium/Low differ by exactly 4,476.40 (about 76 customers who spent exactly 58.90 are classed as Medium in Power BI and partly as Low in SQL's NTILE). Note: the first attempt failed because it was created as a measure instead of a column.**
 
+
+
+**- Product Analysis page: the lowest-revenue view is a table (category, Units Sold, Total Revenue) with a visual-level filter Units Sold >= 50, sorted ascending. Measures can only be used as visual-level filters, not page-level filters, and the Bottom 10 filter combined with the units filter returned an empty chart.**
+
