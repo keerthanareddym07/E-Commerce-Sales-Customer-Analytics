@@ -270,3 +270,7 @@
 
 **- Product Analysis, lowest-revenue categories with at least 50 units sold (table): dvds\_blu\_ray 4,559.49 (62 units), books\_imported 4,639.85 (60), cine\_photo 6,933.46 (72), tablets\_printing\_image 7,528.41, christmas\_supplies 8,787.83. Matches SQL Q31. Low revenue does not prove a bad category: there is no cost/margin data, and price and volume both affect revenue.**
 
+
+
+**- Product Analysis: lowest-revenue table now uses the measure Revenue (50+ units) = IF(Units Sold >= 50, Total Revenue) with a Bottom 10 filter, so the 50-unit rule is applied before the ranking. It shows the same ten categories as SQL Q31 (revenue total 102,858.90, 1,337 units). The earlier approach (Bottom 10 plus a separate Units Sold filter) returned an empty result.**
+
