@@ -120,10 +120,27 @@ Write each as: **Finding → Action → How to measure it.** Only use findings f
 
 ## 8\. Limitations
 
-* No cost data, so no profit.
-* No product names.
-* Limited repeat purchasing in the data, which limits retention analysis.
-* Incomplete first and last months.
-* Data is from 2016 to 2018 and may not reflect today's market.
-* Public sample, not complete company data.
+\## 8. Limitations
+
+
+
+\- \*\*No cost or margin data.\*\* The dataset has no product cost, so profit cannot be analyzed. All figures are revenue (item prices, freight excluded). Low revenue does not prove a weak category.
+
+\- \*\*No product names.\*\* Products are identified only by ID and category, and 610 products have no category (shown as "unknown").
+
+\- \*\*Uneven time coverage.\*\* 2016 has only 3 thin months (293 orders), and Sep 2018 has 1 valid order because the dataset ends there. Growth figures use only Feb 2017 to Aug 2018, and year totals are not comparable (2016 is partial, 2018 covers Jan to Aug).
+
+\- \*\*Limited repeat purchasing.\*\* 96.96% of customers ordered once. The data ends in 2018, so some one-time buyers may have returned later, and retention analysis is limited.
+
+\- \*\*Revenue definition choices.\*\* Revenue excludes freight and canceled or unavailable orders. Orders still in progress (about 1.7%) are included. Payment totals are about 1% above item price plus freight, and the cause is not confirmed.
+
+\- \*\*Reviews describe the whole order, not only the product.\*\* 768 orders have no review, some orders have several, and one review row had to be added by hand after the load skipped it (cause not found). Review links to delivery are associations, not proof of cause.
+
+\- \*\*Delivery analysis.\*\* Eight delivered orders have no delivery date and were excluded. The data has no carrier, seller-location or distance information, so the reasons for late or slow delivery are unknown. Average delivery days differ slightly between SQL (12.5) and Python (12.1) because of how days are counted.
+
+\- \*\*Small states.\*\* States with few orders (for example AM with 145 delivered orders) have less stable averages.
+
+\- \*\*Segments are simple.\*\* Customer spend segments use rank or fixed cut-offs, not business-defined thresholds, and Power BI and SQL differ slightly at the boundary (4,476.40 BRL between Medium and Low). Because most customers ordered once, "High" mostly means one large order.
+
+\- \*\*Old public sample.\*\* The data covers 2016 to 2018, is in Brazilian reais, includes Brazil-specific payment types (boleto), and is a sample, not complete company data.
 
