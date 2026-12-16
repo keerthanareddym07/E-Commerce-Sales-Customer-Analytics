@@ -8,7 +8,7 @@ Revenue = item prices, freight excluded; canceled/unavailable orders removed.
 
 ## 1\. Headline numbers
 
-Source: `sql/01\\\\\\\\\\\\\\\_basic\\\\\\\\\\\\\\\_analysis.sql` Q1 to Q6 (checked against the notebook and Power BI cards).
+Source: `sql/01\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\_basic\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\_analysis.sql` Q1 to Q6 (checked against the notebook and Power BI cards).
 
 * Valid orders: 98,199
 * Real customers (unique people): 94,983
@@ -73,30 +73,50 @@ Write each as: **Finding → Action → How to measure it.** Only use findings f
 
 
 \- Finding: Late deliveries are strongly linked to low review scores, but lateness is not simply a remote-state problem. Remote         states are slow yet are promised long windows, so they are rarely late, apart from a few states where                           many orders miss the promised date.
-- Evidence: 8.11% of delivered orders (7,826 of 96,470) arrived after the estimated date. Late orders scored 2.57 on average against 4.29 for on-time orders (SQL Q38, Q39). AM is the slowest state (26.4 days actual) but is promised 45.9 days and only 4.14% of its 145 orders were late. AL (23.93% late, 397 orders) and PA (12.37% late, 946 orders) are well above the overall rate. SP is promised 19.8 days, delivers in 8.7, and has 5.89% late orders.
-- Action: Find out why orders are late in AL and PA (for example which sellers or routes are involved) before changing delivery estimates. Estimates look generous in most states.
-- Metric: Share of late deliveries in AL and PA (23.93% and 12.37% today) and the average review score of late orders (2.57 today).
-- Caveat: This is an association, not proof that lateness causes low scores. The data has no information on why orders were late (carrier, seller, distance). AM has only 145 delivered orders, so its figures are less stable. Averages hide the spread of delivery times.
+
+* Evidence: 8.11% of delivered orders (7,826 of 96,470) arrived after the estimated date. Late orders scored 2.57 on average against 4.29 for on-time orders (SQL Q38, Q39). AM is the slowest state (26.4 days actual) but is promised 45.9 days and only 4.14% of its 145 orders were late. AL (23.93% late, 397 orders) and PA (12.37% late, 946 orders) are well above the overall rate. SP is promised 19.8 days, delivers in 8.7, and has 5.89% late orders.
+* Action: Find out why orders are late in AL and PA (for example which sellers or routes are involved) before changing delivery estimates. Estimates look generous in most states.
+* Metric: Share of late deliveries in AL and PA (23.93% and 12.37% today) and the average review score of late orders (2.57 today).
+* Caveat: This is an association, not proof that lateness causes low scores. The data has no information on why orders were late (carrier, seller, distance). AM has only 145 delivered orders, so its figures are less stable. Averages hide the spread of delivery times.
+
 
 
 2. \### Recommendation 2: Reduce dependence on a few states
-
-- Finding: Revenue is concentrated in a small number of states, and the remote states pay more for delivery.
-- Evidence: Three states bring 63.36% of revenue: SP 38.27% (5,163,867.22 BRL), RJ 13.43% and MG 11.66%. The top five states bring 73.88% (SQL Q16; Power BI Executive Overview). Freight is 13.83% of revenue in SP, against 24% to 26% in MA, RO and AM (SQL Q18). Those remote states are also among the slowest to receive orders (AM 26.4 days, against 8.7 in SP; SQL Q40).
-- Action: Protect service quality in the three big states, since a problem there would hit most of the revenue. In parallel, test ways to make buying easier in the remote states, such as clearer delivery estimates or a lower shipping cost for first orders.
-- Metric: Share of revenue from outside the top three states (36.64% today), and the freight share of revenue in remote states.
-- Caveat: The data cannot say why SP leads. It may simply be the largest market, but there is no population or market-size data here. It also has no cost, marketing or competitor information, so we can't say whether growing the small states would pay off. Small states have few orders (for example AM has 145 delivered orders), so their averages are less stable.
-
+* Finding: Revenue is concentrated in a small number of states, and the remote states pay more for delivery.
+* Evidence: Three states bring 63.36% of revenue: SP 38.27% (5,163,867.22 BRL), RJ 13.43% and MG 11.66%. The top five states bring 73.88% (SQL Q16; Power BI Executive Overview). Freight is 13.83% of revenue in SP, against 24% to 26% in MA, RO and AM (SQL Q18). Those remote states are also among the slowest to receive orders (AM 26.4 days, against 8.7 in SP; SQL Q40).
+* Action: Protect service quality in the three big states, since a problem there would hit most of the revenue. In parallel, test ways to make buying easier in the remote states, such as clearer delivery estimates or a lower shipping cost for first orders.
+* Metric: Share of revenue from outside the top three states (36.64% today), and the freight share of revenue in remote states.
+* Caveat: The data cannot say why SP leads. It may simply be the largest market, but there is no population or market-size data here. It also has no cost, marketing or competitor information, so we can't say whether growing the small states would pay off. Small states have few orders (for example AM has 145 delivered orders), so their averages are less stable.
+* 
 3. \### Recommendation 3: Look after the leading categories and check the low-rated ones
 
 
 
 \- Finding: Revenue is spread across many categories, the same three categories lead in both years, and a few sizeable categories have lower review scores than the rest.
-- Evidence: The top 3 categories bring 25.87% of revenue (health\_beauty 9.31%, watches\_gifts 8.88%, bed\_bath\_table 7.68%) and the top 10 bring 62.38% (SQL Q30). The same three lead in 2017 and in Jan-Aug 2018, although health\_beauty moved from third to first (SQL Q42). bed\_bath\_table sells the most units (11,097) at about 93 BRL each, while computers has the highest average price (1,098.34 BRL) (Power BI scatter chart). Three categories score clearly below the overall average review score of about 4.09: office\_furniture 3.62 (1,262 reviewed orders), fashion\_male\_clothing 3.73 (110) and audio 3.84 (346) (SQL Q36, Q41).
-- Action: Keep the three leading categories well stocked and well served, since together they bring about a quarter of revenue, and find out why office\_furniture, fashion\_male\_clothing and audio score lower (for example whether they have more late deliveries) before changing anything.
-- Metric: Revenue share of the top categories, and the average review score of office\_furniture, fashion\_male\_clothing and audio.
 
-\- Caveat: The data has no cost or margin information, so we cannot say which categories are the most profitable. Low revenue          does not mean a bad category. Review scores describe the whole order (delivery, seller), not only the product,                    and fashion\_male\_clothing has only 110 reviewed orders, so its score is less reliable.     
+* Evidence: The top 3 categories bring 25.87% of revenue (health\_beauty 9.31%, watches\_gifts 8.88%, bed\_bath\_table 7.68%) and the top 10 bring 62.38% (SQL Q30). The same three lead in 2017 and in Jan-Aug 2018, although health\_beauty moved from third to first (SQL Q42). bed\_bath\_table sells the most units (11,097) at about 93 BRL each, while computers has the highest average price (1,098.34 BRL) (Power BI scatter chart). Three categories score clearly below the overall average review score of about 4.09: office\_furniture 3.62 (1,262 reviewed orders), fashion\_male\_clothing 3.73 (110) and audio 3.84 (346) (SQL Q36, Q41).
+* Action: Keep the three leading categories well stocked and well served, since together they bring about a quarter of revenue, and find out why office\_furniture, fashion\_male\_clothing and audio score lower (for example whether they have more late deliveries) before changing anything.
+* Metric: Revenue share of the top categories, and the average review score of office\_furniture, fashion\_male\_clothing and audio.
+
+\- Caveat: The data has no cost or margin information, so we cannot say which categories are the most profitable. Low revenue          does not mean a bad category. Review scores describe the whole order (delivery, seller), not only the product,                    and fashion\_male\_clothing has only 110 reviewed orders, so its score is less reliable.
+
+
+
+\### Recommendation 4: Test ways to get first-time buyers to place a second order
+
+
+
+\- Finding: Almost all customers bought only once, and most of the few who came back stopped after a second order.
+
+\- Evidence: 92,096 of 94,983 customers (96.96%) placed a single order. The 2,887 repeat customers (3.04%) bring 5.56% of revenue (750,468.43 BRL), and about 92% of them ordered exactly twice (2,651 customers; only 236 ordered three or more times) (SQL Q22, Q23; Power BI Customer Insights page). Each repeat customer spent about 260 BRL on average, against about 138 BRL for each one-time customer.
+
+\- Action: Test a follow-up message or offer after a customer's first delivered order, aimed at getting a second order, and compare the customers who receive it with those who do not.
+
+\- Metric: Repeat customer % (3.04% today), and the share of first-time buyers who place a second order.
+
+\- Caveat: The data ends in 2018, so some one-time buyers may have returned later. The data has no marketing, price or reason-for-purchase information, so we do not know why customers do not return, and this is an idea to test, not a proven result. The repeat customers are a small group, so their averages are less reliable.
+
+
 
 ## 8\. Limitations
 
