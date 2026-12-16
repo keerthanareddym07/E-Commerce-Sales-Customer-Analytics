@@ -68,12 +68,17 @@ Write each as: **Finding → Action → How to measure it.** Only use findings f
 
 
 
-1. \### Recommendation 1: Improve delivery reliability
-* Finding: Late deliveries are strongly linked to low review scores, and remote states wait much longer for their orders.
-* Evidence: 8.11% of delivered orders (7,826 of 96,470) arrived after the estimated date. Orders delivered late scored 2.57 on average, against 4.29 for on-time orders (SQL Q38, Q39). Average delivery takes 12.5 days overall. The slowest state is AM (26.4 days, only 145 orders) and the fastest is SP (8.7 days, 40,494 orders) (SQL Q40).
-* Action: Test more realistic delivery estimates for slow, remote states (AM, AL, PA), and look into which sellers or routes cause most of the late orders.
-* Metric: Share of late deliveries (8.11% today), and the average review score of late orders (2.57 today).
-* Caveat: This is an association, not proof that late delivery causes low scores. The data has no information on why orders were late (carrier, seller or distance), and AM has few orders, so its average is less stable.
+1. \### Recommendation 1: Reduce late deliveries where they are concentrated
+
+
+
+\- Finding: Late deliveries are strongly linked to low review scores, but lateness is not simply a remote-state problem. Remote states are slow yet are promised long windows, so they are rarely late, apart from a few states where many orders miss the promised date.
+- Evidence: 8.11% of delivered orders (7,826 of 96,470) arrived after the estimated date. Late orders scored 2.57 on average against 4.29 for on-time orders (SQL Q38, Q39). AM is the slowest state (26.4 days actual) but is promised 45.9 days and only 4.14% of its 145 orders were late. AL (23.93% late, 397 orders) and PA (12.37% late, 946 orders) are well above the overall rate. SP is promised 19.8 days, delivers in 8.7, and has 5.89% late orders.
+- Action: Find out why orders are late in AL and PA (for example which sellers or routes are involved) before changing delivery estimates. Estimates look generous in most states.
+- Metric: Share of late deliveries in AL and PA (23.93% and 12.37% today) and the average review score of late orders (2.57 today).
+- Caveat: This is an association, not proof that lateness causes low scores. The data has no information on why orders were late (carrier, seller, distance). AM has only 145 delivered orders, so its figures are less stable. Averages hide the spread of delivery times.
+
+
 2. \### Recommendation 2: Reduce dependence on a few states
 
 - Finding: Revenue is concentrated in a small number of states, and the remote states pay more for delivery.

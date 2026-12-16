@@ -278,3 +278,7 @@
 
 **- Scatter chart (units sold vs average price): bed\_bath\_table has the most units (11,097, average price about 93 BRL); computers has the highest average price (1,098.34 BRL, few units). Categories reach their revenue in different ways (volume vs price), which the revenue ranking does not show. No cost data, so no conclusion about profit.**
 
+
+
+**- Delivery by state (delivered orders with a delivery date, states with at least 100 orders): promised vs actual days and late share. AM promised 45.9, actual 26.4, 4.14% late (145 orders); AL 33.2 / 24.5 / 23.93% (397); PA 37.8 / 23.7 / 12.37% (946); MG 25.2 / 11.9 / 5.61%; PR 25.3 / 11.9 / 5.00%; SP 19.8 / 8.7 / 5.89% (40,494). Overall late share 8.11%. Slow is not the same as late: remote states are promised long windows. AL and PA stand out for late orders. Recommendation 1 rewritten to target AL and PA.**
+
