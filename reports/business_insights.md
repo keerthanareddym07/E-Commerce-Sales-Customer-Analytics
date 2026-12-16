@@ -8,7 +8,7 @@ Revenue = item prices, freight excluded; canceled/unavailable orders removed.
 
 ## 1\. Headline numbers
 
-Source: `sql/01\\\\\\\_basic\\\\\\\_analysis.sql` Q1 to Q6 (checked against the notebook and Power BI cards).
+Source: `sql/01\\\\\\\\\\\\\\\_basic\\\\\\\\\\\\\\\_analysis.sql` Q1 to Q6 (checked against the notebook and Power BI cards).
 
 * Valid orders: 98,199
 * Real customers (unique people): 94,983
@@ -69,13 +69,18 @@ Write each as: **Finding → Action → How to measure it.** Only use findings f
 
 
 1. \### Recommendation 1: Improve delivery reliability
+* Finding: Late deliveries are strongly linked to low review scores, and remote states wait much longer for their orders.
+* Evidence: 8.11% of delivered orders (7,826 of 96,470) arrived after the estimated date. Orders delivered late scored 2.57 on average, against 4.29 for on-time orders (SQL Q38, Q39). Average delivery takes 12.5 days overall. The slowest state is AM (26.4 days, only 145 orders) and the fastest is SP (8.7 days, 40,494 orders) (SQL Q40).
+* Action: Test more realistic delivery estimates for slow, remote states (AM, AL, PA), and look into which sellers or routes cause most of the late orders.
+* Metric: Share of late deliveries (8.11% today), and the average review score of late orders (2.57 today).
+* Caveat: This is an association, not proof that late delivery causes low scores. The data has no information on why orders were late (carrier, seller or distance), and AM has few orders, so its average is less stable.
+2. \### Recommendation 2: Reduce dependence on a few states
 
-- Finding: Late deliveries are strongly linked to low review scores, and remote states wait much longer for their orders.
-- Evidence: 8.11% of delivered orders (7,826 of 96,470) arrived after the estimated date. Orders delivered late scored 2.57 on average, against 4.29 for on-time orders (SQL Q38, Q39). Average delivery takes 12.5 days overall. The slowest state is AM (26.4 days, only 145 orders) and the fastest is SP (8.7 days, 40,494 orders) (SQL Q40).
-- Action: Test more realistic delivery estimates for slow, remote states (AM, AL, PA), and look into which sellers or routes cause most of the late orders.
-- Metric: Share of late deliveries (8.11% today), and the average review score of late orders (2.57 today).
-- Caveat: This is an association, not proof that late delivery causes low scores. The data has no information on why orders were late (carrier, seller or distance), and AM has few orders, so its average is less stable.
-2. \[ finding ] → \[ action ] → \[ metric to watch ]
+- Finding: Revenue is concentrated in a small number of states, and the remote states pay more for delivery.
+- Evidence: Three states bring 63.36% of revenue: SP 38.27% (5,163,867.22 BRL), RJ 13.43% and MG 11.66%. The top five states bring 73.88% (SQL Q16; Power BI Executive Overview). Freight is 13.83% of revenue in SP, against 24% to 26% in MA, RO and AM (SQL Q18). Those remote states are also among the slowest to receive orders (AM 26.4 days, against 8.7 in SP; SQL Q40).
+- Action: Protect service quality in the three big states, since a problem there would hit most of the revenue. In parallel, test ways to make buying easier in the remote states, such as clearer delivery estimates or a lower shipping cost for first orders.
+- Metric: Share of revenue from outside the top three states (36.64% today), and the freight share of revenue in remote states.
+- Caveat: The data cannot say why SP leads. It may simply be the largest market, but there is no population or market-size data here. It also has no cost, marketing or competitor information, so we can't say whether growing the small states would pay off. Small states have few orders (for example AM has 145 delivered orders), so their averages are less stable.
 3. \[ finding ] → \[ action ] → \[ metric to watch ]
 
 ## 8\. Limitations
