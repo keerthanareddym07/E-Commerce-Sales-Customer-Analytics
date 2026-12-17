@@ -16,7 +16,7 @@ An online marketplace has thousands of transactions but no clear view of how its
 4. Link delivery performance to customer satisfaction.
 5. Provide recommendations based only on the evidence.
 
-## Dataset
+## \## Dataset
 
 * \- \*\*Source:\*\* \[Brazilian E-Commerce Public Dataset by Olist (Kaggle)](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce), licensed CC BY-NC-SA 4.0. Credit: Olist.
 * \- \*\*Content:\*\* 9 related tables of anonymized orders from 2016 to 2018 (99,441 orders).
@@ -87,14 +87,57 @@ The full analysis is in \[reports/business\_insights.md]
 
 
 
-## Dashboard **\[to fill]**
+## \## Dashboard
 
-Add real screenshots from your Power BI report to `dashboard-screenshots/` and link them here:
-`!\[Executive Overview](dashboard-screenshots/page1\_overview.png)`
 
-## Recommendations **\[to fill]**
 
-Each recommendation should state the finding, the action and the metric to track.
+The Power BI report has four pages. The Year slicer is synchronized across pages, and the customer visuals do not react to it (they describe each customer's total orders over the whole dataset).
+
+
+
+\### Executive Overview
+
+!\[Executive Overview](dashboard-screenshots/page1\_overview.png)
+
+
+
+\### Sales Performance
+
+!\[Sales Performance](dashboard-screenshots/page2\_sales\_performance.png)
+
+
+
+\### Customer Insights
+
+!\[Customer Insights](dashboard-screenshots/page3\_customer\_insights.png)
+
+
+
+\### Product Analysis
+
+!\[Product Analysis](dashboard-screenshots/page4\_product\_analysis.png)
+
+
+
+## \## Recommendations
+
+
+
+1\. \*\*Reduce late deliveries where they are concentrated.\*\* Late orders score 2.57 against 4.29 for on-time orders. Investigate why orders are late in AL (23.93% late) and PA (12.37% late) before changing delivery estimates.
+
+2\. \*\*Reduce dependence on a few states.\*\* SP, RJ and MG bring 63.36% of revenue. Protect service in those states, and test ways to make buying easier in remote states.
+
+3\. \*\*Look after the leading categories and check the low-rated ones.\*\* Keep health\_beauty, watches\_gifts and bed\_bath\_table well served, and find out why office\_furniture, fashion\_male\_clothing and audio score lower.
+
+4\. \*\*Test ways to get first-time buyers to place a second order.\*\* 96.96% of customers bought once.
+
+
+
+Each recommendation has its evidence and caveats in \[reports/business\_insights.md](reports/business\_insights.md).
+
+
+
+
 
 ## Limitations
 
@@ -115,5 +158,9 @@ Each recommendation should state the finding, the action and the metric to track
 
 ## Author
 
-\[Your name], final-year B.Tech Data Science student. \[LinkedIn] | \[GitHub]
+M.Keerthana, final-year B.Tech Data Science student. 
+
+\[LinkedIn](www.linkedin.com/in/keerthanareddy07) |
+
+&#x20;\[GitHub](https://github.com/keerthanareddym07)
 
