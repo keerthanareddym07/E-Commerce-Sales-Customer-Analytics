@@ -8,7 +8,7 @@ Revenue = item prices, freight excluded; canceled/unavailable orders removed.
 
 ## 1\. Headline numbers
 
-Source: `sql/01\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\_basic\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\_analysis.sql` Q1 to Q6 (checked against the notebook and Power BI cards).
+Source: `sql/01\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\_basic\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\_analysis.sql` Q1 to Q6 (checked against the notebook and Power BI cards).
 
 * Valid orders: 98,199
 * Real customers (unique people): 94,983
@@ -20,20 +20,33 @@ Source: `sql/01\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\_basic\\\\\\\\\\\\\\\\\\\\\\\\\\\\
 
 ## 2\. Sales trend
 
-Source: Q8 to Q15.
+Source: SQL Q8, Q9, Q13; Python monthly table; Power BI Sales Performance page.
 
-* Shape of monthly revenue and when it grew or fell: \[ ... ]
-* Peak month(s) and a possible reason (only if the data supports it): \[ ... ]
-* Months excluded from growth statements because they are incomplete: \[ ... ]
-* Year-over-year comparison, where both periods exist: \[ ... ]
+\- Shape of monthly revenue: Revenue climbed through 2017, from 120,098.27 BRL in Jan 2017 to 660,179.62 BRL in Oct 2017, peaked in Nov 2017 at 1,003,862.14 BRL (+52.06% vs Oct), fell 26.07% in Dec 2017, and then stayed in a band of about 838k to 994k BRL a month from Jan to Aug 2018.
+
+\- Peak months: Nov 2017 (1,003,862.14 BRL), then Apr 2018 (993,592.98) and May 2018 (992,871.75), all within about 1% of each other. The cause of the Nov 2017 peak is not in the data.
+
+\- Months excluded from growth statements: 2016-09, 2016-10, 2016-12, 2017-01 and 2018-09 have very few orders (1 to 787), so their growth percentages are meaningless; November 2016 and October 2018 have no sales at all. Growth uses only Feb 2017 to Aug 2018.
+
+\- Year-over-year, using the same months (Jan to Aug): 2018 had 7,341,037.41 BRL from 53,530 orders against 3,080,850.81 BRL from 22,562 orders in 2017, about +138% revenue and +137% orders. Growth came from order volume, not larger orders, and it starts from a small 2017 base.
+
+
 
 ## 3\. Where sales come from
 
-Source: Q16 to Q19.
+Source: SQL Q16 to Q19; Power BI Executive Overview page.
 
-* Top 3 states and their share of revenue: \[ ... ]
-* States where freight is a large share of revenue: \[ ... ]
-* Payment method mix: \[ ... ]
+\- Top 3 states and their share of revenue: SP 38.27% (5,163,867.22 BRL, 41,125 orders), RJ 13.43% (1,811,623.42 BRL) and MG 11.66% (1,573,508.20 BRL), together 63.36% of revenue. The top five states bring 73.88%.
+
+\- Order value by state (states with at least 100 orders): SP has the lowest average order value (125.57 BRL, against 137.42 overall), while small states are higher (PB 216.34 BRL with 531 orders). Small states have fewer orders, so their averages are less stable.
+
+\- States where freight is a large share of revenue: MA 26.32%, RO 24.75% and AM 24.51% (against 13.83% in SP and 16.38% to 16.76% in MS and DF), so remote states pay proportionally more for delivery. The data has no distance information, so the cause is not confirmed.
+
+\- Payment method mix: credit card 78.34% of payment value (76,505 orders), boleto 17.92% (19,784), voucher 2.37% (3,866) and debit card 1.36% (1,528). Caution: this comes from the payments table, which includes freight and canceled orders, so it describes payment habits and is not the same as revenue. Orders paid with more than one method are counted under each method.
+
+
+
+
 
 ## 4\. Customers
 
