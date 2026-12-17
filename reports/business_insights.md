@@ -50,12 +50,19 @@ Source: SQL Q16 to Q19; Power BI Executive Overview page.
 
 ## 4\. Customers
 
-Source: Q20 to Q29.
+Source: SQL Q20 to Q29; Python customer analysis; Power BI Customer Insights page.
 
-* Share of one-time customers and the share of revenue they bring: \[ ... ]
-* Share of repeat customers: \[ ... ]
-* Revenue concentration (top 20% of customers produce \[ ... ]% of revenue): \[ ... ]
-* Average days to a second order, if available: \[ ... ]
+\- Share of one-time customers and the revenue they bring: 92,096 of 94,983 customers (96.96%) ordered once, bringing 12,743,932.31 BRL (94.44% of revenue).
+
+\- Share of repeat customers: 2,887 customers (3.04%) ordered at least twice and bring 750,468.43 BRL (5.56% of revenue). About 92% of them ordered exactly twice (2,651 customers); only 236 ordered three or more times, and the maximum is 16 orders for one person.
+
+\- Revenue concentration (customers ranked by total spend, split into five equal groups): the top 20% of customers bring 56.67% of revenue (about 403 BRL each), the next 20% bring 19.72%, and the bottom 20% bring 3.61% (about 26 BRL each). The 80/20 rule does not hold (the top 40% bring 76.39%).
+
+\- Typical spend per customer: the average is 142.07 BRL but the median is 89.89 BRL, because a few large orders pull the average up. The median describes a typical customer better.
+
+\- Spend segments (three equal groups): High (128.90 BRL and above) brings 70.83% of revenue, Medium 20.97% and Low 8.19%. Because 97% of customers ordered once, a high spend usually means one large order, not a loyal customer.
+
+
 
 ## 5\. Products
 
