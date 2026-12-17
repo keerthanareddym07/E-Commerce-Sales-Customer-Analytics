@@ -82,12 +82,19 @@ Source: SQL Q30, Q31, Q36, Q37, Q41; Power BI Product Analysis page.
 
 ## 6\. Delivery and satisfaction
 
-Source: Q38 to Q41.
+Source: SQL Q38 to Q41, plus the delivery-by-state query (promised vs actual days); Python delivery analysis.
 
-* Average delivery time and the share of late deliveries: \[ ... ]
-* Average review score on time vs late: \[ ... ]
-* Slowest states: \[ ... ]
-* Remember: this is an association, not proof that late delivery causes low scores.
+\- Average delivery time and the share of late deliveries: Among 96,470 delivered orders with a delivery date, the average delivery takes 12.5 days (SQL date difference; Python gives 12.1 because it drops partial days). 7,826 orders (8.11%) arrived after the estimated date.
+
+\- Average review score on time vs late: on-time orders score 4.29 (88,163 reviewed orders) and late orders score 2.57 (7,661). The overall average is about 4.09, and 11.51% of all reviews are 1 star.
+
+\- Slowest states (actual days): AM 26.4 (145 delivered orders), AL 24.5 (397) and PA 23.7 (946), against 8.7 in SP (40,494). Slow is not the same as late: AM is promised 45.9 days and only 4.14% of its orders are late, while AL (promised 33.2 days) has 23.93% late orders and PA (promised 37.8 days) has 12.37%, against 8.11% overall. AL and PA are slow and often late.
+
+\- Remember: this is an association, not proof that late delivery causes low scores. The data has no information on why orders were late (carrier, seller or distance), and small states such as AM have few orders, so their averages are less stable.
+
+
+
+
 
 ## 7\. Recommendations
 
