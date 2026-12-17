@@ -66,12 +66,19 @@ Source: SQL Q20 to Q29; Python customer analysis; Power BI Customer Insights pag
 
 ## 5\. Products
 
-Source: Q30 to Q37.
+Source: SQL Q30, Q31, Q36, Q37, Q41; Power BI Product Analysis page.
 
-* Top 5 categories and their share of revenue: \[ ... ]
-* Categories with meaningful volume but low revenue: \[ ... ]
-* Seller concentration: \[ ... ]
-* Categories with the lowest review scores: \[ ... ]
+\- Top 5 categories and their share of revenue: health\_beauty 9.31% (1,255,695.13 BRL), watches\_gifts 8.88% (1,198,185.21 BRL), bed\_bath\_table 7.68% (1,035,964.06 BRL), sports\_leisure 7.26% and computers\_accessories 6.70%, together 39.83%. Revenue is spread across many categories: the top 10 bring 62.38%.
+
+\- Volume versus price: bed\_bath\_table sells the most units (11,097, about 93 BRL each) but ranks third in revenue; computers has the highest average price (1,098.34 BRL) with few units.
+
+\- Categories with meaningful volume but low revenue (at least 50 units sold): dvds\_blu\_ray 4,559.49 BRL (62 units), books\_imported 4,639.85 BRL (60) and cine\_photo 6,933.46 BRL (72). Low revenue does not prove a bad category: there is no cost or margin data.
+
+\- Seller concentration: the top 3 sellers bring 1.70%, 1.65% and 1.48% of revenue (4.83% together), so revenue does not depend on a few sellers.
+
+\- Categories with the lowest review scores (at least 100 reviewed orders, overall average about 4.09): office\_furniture 3.62 (1,262 orders), fashion\_male\_clothing 3.73 (110) and audio 3.84 (346). Review scores describe the whole order, not only the product.
+
+
 
 ## 6\. Delivery and satisfaction
 
