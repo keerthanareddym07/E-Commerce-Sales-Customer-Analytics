@@ -4,11 +4,11 @@ An end-to-end analytics project on real marketplace data: MySQL, SQL, Python and
 
 
 
-## Business problem
+## \## Business problem
 
 An online marketplace has thousands of transactions but no clear view of how its revenue is growing, which categories and regions drive it, who its customers are, and whether delivery performance affects customer satisfaction. This project analyzes the data and presents the answers in a dashboard for decision-makers.
 
-## Objectives
+## \## Objectives
 
 1. Measure sales performance and trends (revenue, orders, customers, average order value, growth).
 2. Understand customer behaviour (value, concentration, one-time vs repeat).
@@ -23,33 +23,46 @@ An online marketplace has thousands of transactions but no clear view of how its
 * \- \*\*Not included in this repository:\*\* the raw data and the Power BI file. To reproduce the project, download the CSV files from Kaggle and place them in `dataset/original/`.
 * \- \*\*Currency:\*\* all monetary values are in Brazilian reais (BRL).
 * \- \*\*Purpose:\*\* this project is for learning and portfolio purposes only.
-* \- Full column descriptions and limitations: `documentation/dataset\_documentation.md`.
+* \- Full column descriptions and limitations: `documentation/dataset\\\_documentation.md`.
 
-## Tools
+## \## Tools
 
-MySQL 8 and MySQL Workbench, SQL, Python (Pandas, NumPy, Matplotlib, Seaborn, Jupyter), Power BI Desktop, Excel (optional), Git/GitHub.
+MySQL 8 and MySQL Workbench, SQL, Python (Pandas, NumPy, Matplotlib, Seaborn; notebook run in Google Colab), Power BI Desktop, Git/GitHub.
 
-## Project structure
+## \## Project structure
 
+E-Commerce-Sales-Customer-Analytics/
+
+├── README.md
+
+├── requirements.txt
+
+├── database/              schema, load, validation and view scripts (MySQL)
+
+├── sql/                   business queries (basic, sales, customer, product, advanced)
+
+├── python/                ecommerce\_eda.ipynb (EDA and cross-check of the SQL numbers)
+
+├── powerbi/               data model, DAX measures and dashboard design notes
+
+├── dashboard-screenshots/ the four dashboard pages
+
+├── reports/               business\_insights.md
+
+└── documentation/         decision log, dataset documentation, workflow, troubleshooting
+
+
+
+The `sql/` folder holds 45 numbered queries. The queries used in the report were run and cross-checked against Python and Power BI; the others are extra practice queries and were not used for any result.
 ```
-Ecommerce-Data-Analytics/
-├── README.md, START\_HERE.md, requirements.txt
-├── dataset/        original/ (download here), cleaned/
-├── database/       create, load, validate, views, import guide
-├── sql/            45 business queries in 5 files
-├── python/         ecommerce\_eda.ipynb, supporting\_scripts/
-├── powerbi/        data model, DAX measures, dashboard design guide
-├── reports/        business\_insights.md
-└── documentation/  dataset docs, workflow, troubleshooting, roadmap, interview prep
-```
 
-## Method
+## \## Method
 
 1. **Database:** designed a MySQL schema with primary and foreign keys and loaded the nine tables.
-2. **Validation:** uniqueness, orphan-row, NULL, duplicate and reconciliation checks (`database/data\_validation.sql`).
+2. **Validation:** uniqueness, orphan-row, NULL, duplicate and reconciliation checks (`database/data\\\_validation.sql`).
 3. **Key decisions:**
 
-   * Customers are counted with `customer\_unique\_id`, because `customer\_id` changes with every order.
+   * Customers are counted with `customer\\\_unique\\\_id`, because `customer\\\_id` changes with every order.
    * Revenue = sum of item price, excluding freight.
    * Canceled and unavailable orders are excluded from sales.
    * Payments and reviews are aggregated to one row per order before joining, to avoid inflating revenue.
@@ -139,7 +152,7 @@ Each recommendation has its evidence and caveats in \[reports/business\_insights
 
 
 
-## Limitations
+## \## Limitations
 
 * No cost data, so profit cannot be analyzed.
 * No product names.
@@ -147,18 +160,27 @@ Each recommendation has its evidence and caveats in \[reports/business\_insights
 * First and last months are incomplete, so growth statements exclude them.
 * Data covers 2016 to 2018 only.
 
-## How to reproduce
+## \## How to reproduce
 
-1. Read `START\_HERE.md` and install the tools.
-2. Download the dataset into `dataset/original/` and run `python python/supporting\_scripts/check\_schema.py`.
-3. Run the scripts in `database/` (see `database/import\_instructions.md`).
-4. Run the queries in `sql/`.
-5. Run `python/ecommerce\_eda.ipynb`.
-6. Build the dashboard using `powerbi/`.
+1\. Install MySQL 8 (with Workbench) and download the Olist CSV files from Kaggle.
 
-## Author
+2\. Copy the CSV files to a folder such as C:/olist\_data/ and edit the path in database/load\_data.sql.
 
-M.Keerthana, final-year B.Tech Data Science student. 
+3\. Run the scripts in database/ in this order: create\_database.sql, create\_tables.sql, load\_data.sql, data\_validation.sql, create\_views.sql.
+
+4\. Run the queries in sql/.
+
+5\. Open python/ecommerce\_eda.ipynb (Jupyter or Google Colab) and point DATA\_DIR to the folder with the CSV files.
+
+6\. In Power BI Desktop, connect to the MySQL database olist\_ecommerce, load the views vw\_sales and vw\_customer\_summary, and follow powerbi/data\_model.md and powerbi/dax\_measures.md.
+
+
+
+Known loading issues (Windows line endings in two files, one skipped review row) are documented in documentation/decisions.md.
+
+## \## Author
+
+M.Keerthana, final-year B.Tech Data Science student.
 
 \[LinkedIn](www.linkedin.com/in/keerthanareddy07) |
 
